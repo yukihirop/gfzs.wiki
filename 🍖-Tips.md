@@ -17,7 +17,7 @@ function gfzs_google_fuzzy_search(){
               FLAG_N=1
               ;;
           -s | --score)
-              FLAG_SC=1
+              FLAG_S=1
               GFZS_SCORE=$2
               shift
               ;;
