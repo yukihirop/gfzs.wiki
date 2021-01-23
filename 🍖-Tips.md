@@ -27,5 +27,5 @@ alias ggr=gfzs_google_fuzzy_search
 ```
 
 ```bash
-ggr python scipy
+$ ggr python scipy
 ```
